@@ -3,69 +3,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Valkiria | Fuerza y Estilo Sin Límites</title>
+    <title>VALKIRIA — Esencia y Diseño</title>
+    <!-- Tipografías minimalistas de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- CABECERA Y NAVEGACIÓN -->
+    <!-- CABECERA MINIMALISTA -->
     <header id="inicio">
-        <div class="logo-container">
-            <!-- Sube tu logo a GitHub o cambia el src -->
-            <h1>VALKIRIA</h1>
+        <div class="brand">
+            <img src="assets/logo-valkiria.png" alt="Logotipo minimalista de Valkiria" class="logo" onerror="this.style.display='none'">
+            <span class="brand-name">VALKIRIA</span>
         </div>
         <nav>
             <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#nosotros">La Marca</a></li>
-                <li><a href="#multimedia">Campaña</a></li>
+                <li><a href="#esencia">Esencia</a></li>
+                <li><a href="#campana">Campaña</a></li>
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- SECCIÓN PRINCIPAL (HERO) -->
+    <!-- PORTADA PRINCIPAL (HERO) -->
     <section class="hero">
-        <div class="hero-content">
-            <h2>Despierta tu poder interior</h2>
-            <p>Equipamiento y diseño pensado para quienes conquistan cada reto diario con determinación y autenticidad.</p>
-            <a href="#multimedia" class="btn-cta">Descubre la colección</a>
+        <div class="hero-inner">
+            <p class="eyebrow">COLECCIÓN 2026</p>
+            <h1>La fuerza de lo esencial.</h1>
+            <p class="subtitle">Diseño depurado, carácter atemporal y precisión en cada detalle. Creado para quienes avanzan con determinación.</p>
+            <a href="#campana" class="btn-minimal">Explorar campaña</a>
         </div>
     </section>
 
-    <!-- SECCIÓN DE PRESENTACIÓN -->
+    <!-- PRESENTACIÓN DE MARCA -->
     <main>
-        <section id="nosotros" class="presentacion">
-            <h2>Sobre Valkiria</h2>
-            <p>
-                <strong>Valkiria</strong> nace con la misión de fusionar rendimiento, estética vanguardista y resistencia. 
-                Nos dirigimos a un público joven y activo que busca productos con identidad propia, capaces de adaptarse 
-                tanto al ritmo urbano como a los desafíos más exigentes.
-            </p>
+        <section id="esencia" class="split-section">
+            <div class="text-block">
+                <p class="section-tag">01 / FILOSOFÍA</p>
+                <h2>Menos ruido, más identidad.</h2>
+                <p>
+                    <strong>Valkiria</strong> reinterpreta la elegancia contemporánea eliminando lo superfluo. 
+                    Nos dirigimos a personas que valoran la autenticidad, las líneas puras y los objetos diseñados 
+                    para perdurar en el tiempo.
+                </p>
+            </div>
+            <div class="image-block">
+                <img src="assets/banner-valkiria.jpg" alt="Fotografía editorial de la marca Valkiria" onerror="this.src='https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=900&q=80'">
+            </div>
         </section>
 
-        <!-- SECCIÓN MULTIMEDIA -->
-        <section id="multimedia" class="multimedia-section">
-            <h2>Campaña Oficial Valkiria</h2>
-            <p>Conoce nuestra esencia en movimiento y escucha nuestro manifiesto de marca.</p>
+        <!-- SECCIÓN MULTIMEDIA (VÍDEO Y AUDIO) -->
+        <section id="campana" class="media-section">
+            <div class="section-header">
+                <p class="section-tag">02 / MULTIMEDIA</p>
+                <h2>Manifiesto Visual y Sonoro</h2>
+            </div>
 
-            <div class="media-grid">
+            <div class="media-container">
                 <!-- VÍDEO CON CONTROLES -->
-                <div class="media-card">
-                    <h3>Spot Visual</h3>
+                <div class="media-item">
+                    <div class="media-meta">
+                        <span>VÍDEO PROMOCIONAL</span>
+                        <span>01</span>
+                    </div>
                     <video controls preload="metadata">
                         <source src="assets/promo-valkiria.mp4" type="video/mp4">
-                        Tu navegador no soporta la reproducción de vídeo HTML5.
+                        Tu navegador no soporta vídeo HTML5.
                     </video>
                 </div>
 
                 <!-- AUDIO CON CONTROLES (BOOPY.ME) -->
-                <div class="media-card">
-                    <h3>Cuña Sonora (IA)</h3>
-                    <p>Escucha nuestra presentación en audio:</p>
+                <div class="media-item">
+                    <div class="media-meta">
+                        <span>CUÑA SONORA (IA)</span>
+                        <span>02</span>
+                    </div>
+                    <p class="audio-desc">Escucha nuestra pieza de identidad sonora generada para la campaña.</p>
                     <audio controls>
                         <source src="assets/spot-valkiria.mp3" type="audio/mpeg">
-                        Tu navegador no soporta el elemento de audio HTML5.
+                        Tu navegador no soporta audio HTML5.
                     </audio>
                 </div>
             </div>
@@ -74,8 +92,14 @@
 
     <!-- PIE DE PÁGINA -->
     <footer id="contacto">
-        <p>&copy; 2026 Valkiria Brand. Todos los derechos reservados.</p>
-        <p>Proyecto académico de Marketing Digital | <a href="#inicio">Volver arriba ↑</a></p>
+        <div class="footer-top">
+            <span class="brand-name">VALKIRIA</span>
+            <p>Proyecto académico de Marketing Digital &bull; 2026</p>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; Todos los derechos reservados.</span>
+            <a href="#inicio">Subir &uarr;</a>
+        </div>
     </footer>
 
 </body>
